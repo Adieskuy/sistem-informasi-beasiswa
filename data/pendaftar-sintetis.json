@@ -1,0 +1,6 @@
+[
+  { "id": 101, "nama": "Mahasiswa Uji A", "nim": "9900000001", "prodi": "Prodi Uji" },
+  { "id": 102, "nama": "Mahasiswa Uji B", "nim": "9900000002", "prodi": "Prodi Uji" },
+  { "id": 103, "nama": "Mahasiswa Uji C", "nim": "9900000003", "prodi": "Prodi Uji" },
+  { "id": 104, "nama": "Mahasiswa Uji D", "nim": "9900000004", "prodi": "Prodi Uji" }
+]

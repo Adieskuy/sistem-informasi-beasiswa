@@ -12,6 +12,6 @@ dan Version Control (Studi Kasus 16), mata kuliah Testing dan Implementasi Siste
 HTML, CSS, JavaScript, Git, GitHub, Visual Studio Code
 
 ## Identitas
-- Nama : [ISI NAMA ANDA]
-- NIM  : [ISI NIM ANDA]
+- Nama : Adi Setiawan
+- NIM  : 2305102020
 - Kelas: 7A Sistem Informasi
