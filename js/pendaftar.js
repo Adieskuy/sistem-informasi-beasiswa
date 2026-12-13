@@ -28,6 +28,15 @@ function tambahPendaftar(e) {
   const nim = document.getElementById("p-nim").value.trim();
   const prodi = document.getElementById("p-prodi").value.trim();
 
+  if (!/^\d{8,12}$/.test(nim)) {
+    alert("NIM harus berupa angka 8-12 digit.");
+    return;
+  }
+  if (DB.pendaftar.some(p => p.nim === nim)) {
+    alert("NIM sudah terdaftar.");
+    return;
+  }
+
   DB.pendaftar.push({ id: Date.now(), nama, nim, prodi });
   document.dispatchEvent(new Event("data-berubah"));
   renderPendaftar();
