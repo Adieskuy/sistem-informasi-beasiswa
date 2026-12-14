@@ -6,10 +6,10 @@ function batasiNilai(v) {
   return Math.min(100, Math.max(0, v));
 }
 
-// Memeriksa apakah total bobot sama dengan 1
+// Memeriksa apakah total bobot sama dengan 1 (dengan toleransi pembulatan desimal)
 function validasiBobot(bobot) {
   const total = bobot.ipk + bobot.ekonomi + bobot.prestasi;
-  return total === 1;
+  return Math.abs(total - 1) < 1e-9;
 }
 
 // Menghitung skor seleksi (skala 0-100), dibulatkan 2 desimal
