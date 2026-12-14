@@ -1,5 +1,5 @@
 // Bobot kriteria seleksi (total harus 1.0)
-const BOBOT = { ipk: 0.9, ekonomi: 0.2, prestasi: 0.3 };
+const BOBOT = { ipk: 0.5, ekonomi: 0.2, prestasi: 0.3 };
 
 // Membatasi nilai ke rentang 0-100
 function batasiNilai(v) {
