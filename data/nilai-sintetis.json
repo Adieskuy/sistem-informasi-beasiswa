@@ -1,0 +1,6 @@
+{
+  "101": { "ipk": 90,  "ekonomi": 80,  "prestasi": 70 },
+  "102": { "ipk": 75,  "ekonomi": 60,  "prestasi": 85 },
+  "103": { "ipk": 60,  "ekonomi": 90,  "prestasi": 50 },
+  "104": { "ipk": 120, "ekonomi": -10, "prestasi": 100 }
+}
